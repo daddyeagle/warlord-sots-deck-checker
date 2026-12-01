@@ -361,5 +361,54 @@
         "startingArmy": {}
       }
     }
+  },
+  {
+    "username": "601032639452807178",
+    "discordId": "601032639452807178",
+    "discord_username": "yotakafish#0",
+    "event": "Saga + Box of Greed",
+    "warlord": "Church Enforcer Tancred",
+    "display_name": "yotakafish",
+    "timestamp": "2026-12-01T13:16:33.737Z",
+    "cardList": {
+      "Character": {
+        "count": 24,
+        "mainDeck": {
+          "Toren Yscar": 3,
+          "Sister Kiren": 3,
+          "Ghed Daucet": 3,
+          "Ghed Bane": 3,
+          "Corinne Drac": 3,
+          "Duke Richter": 3
+        },
+        "startingArmy": {
+          "Church Enforcer Tancred": 1,
+          "Justinian": 2,
+          "Genecourt Initiate": 3
+        }
+      },
+      "Action": {
+        "count": 11,
+        "mainDeck": {
+          "Loyalty's Reward": 3,
+          "Prime Positioning": 2,
+          "Lights of Revealing Sword": 3,
+          "Back Alley Tavern": 3
+        },
+        "startingArmy": {}
+      },
+      "Item": {
+        "count": 15,
+        "mainDeck": {
+          "Deverenus' Axe": 3,
+          "Griffon of Andover": 3,
+          "Steelforge Regalia": 3,
+          "Ardian Greathawk": 2,
+          "Myerdeth Mare": 3,
+          "Storm Shard": 1
+        },
+        "startingArmy": {}
+      }
+    }
   }
 ]
