@@ -271,7 +271,10 @@
       "minTotalDeck": 50,
       "checkMainDeckFaction": false,
       "allowAnySetWarlord": false,
-      "editions": [],
+      "editions": [
+        "Saga",
+        "Box of Greed"
+      ],
       "restricted": {
         "names": [],
         "sets": [],
