@@ -309,5 +309,57 @@
         "startingArmy": {}
       }
     }
+  },
+  {
+    "username": "225075257822674944",
+    "discordId": "225075257822674944",
+    "discord_username": "oeagle#0",
+    "event": "Saga + Box of Greed",
+    "warlord": "Z'adok, Prey Herder",
+    "display_name": "daddy_eagle",
+    "timestamp": "2026-12-01T07:49:11.573Z",
+    "cardList": {
+      "Character": {
+        "count": 25,
+        "mainDeck": {
+          "Sutek Razorclaw": 1,
+          "Toren Yscar": 1,
+          "R'Veeka": 3,
+          "Oracle of Kavara": 3,
+          "Ivaas": 1,
+          "Dwarf-Eater": 3,
+          "Brinewater Croc": 3,
+          "Blitzer": 1,
+          "Bikram Bullstrength": 3
+        },
+        "startingArmy": {
+          "Z'adok, Prey Herder": 1,
+          "Sutek Razorclaw": 2,
+          "Brine Fiend": 3
+        }
+      },
+      "Action": {
+        "count": 15,
+        "mainDeck": {
+          "Walk on Wind": 2,
+          "Viscous Goo": 2,
+          "Incinerate": 3,
+          "Flamelance": 3,
+          "Curse of Greed": 3,
+          "Assassin's Strike": 2
+        },
+        "startingArmy": {}
+      },
+      "Item": {
+        "count": 10,
+        "mainDeck": {
+          "Teufeltiger's Shroud": 2,
+          "Revenger": 3,
+          "Cloudracer": 3,
+          "Black Steel Dagger": 2
+        },
+        "startingArmy": {}
+      }
+    }
   }
 ]
