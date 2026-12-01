@@ -720,7 +720,9 @@
         const hasActiveEditionForRuleset = (card, selectedEditions, activeRuleSet) => {
             if (!card || card.isUnknown) return false;
             if (card.isWarlord && activeRuleSet && activeRuleSet.allowAnySetWarlord) return true;
-            return selectedEditions.length === 0 || (Array.isArray(card.editions) && card.editions.some(e => selectedEditions.includes(e)));
+            return selectedEditions.length === 0
+                || (Array.isArray(card.editions) && card.editions.some(e => selectedEditions.includes(e)))
+                || (Array.isArray(card.sets) && card.sets.some(set => selectedEditions.includes(set)));
         };
 
         const isEditionLegal = (card, selectedEditions, activeRuleSet) => hasActiveEditionForRuleset(card, selectedEditions, activeRuleSet);

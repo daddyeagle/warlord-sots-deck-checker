@@ -9,6 +9,12 @@ This backend provides Discord OAuth2 login for secure user authentication.
 
 ## Event deck submissions
 
+In the Config Editor, a ruleset's **editions or sets** field accepts
+comma-separated, exact card edition names or printing set names (for example,
+`Ancients, Temple of Lore (ToL)`). A card passes the edition check if any of
+its editions or printing sets matches. Leave the field empty to allow all
+editions and sets. Other ruleset restrictions still apply.
+
 In the Config Editor, select **Keep all deck submissions** when creating an
 event, or toggle **Keep all decks from each player** under Manage Events. With
 the option enabled, each upload adds a separate deck and submission for that
