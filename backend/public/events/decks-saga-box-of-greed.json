@@ -101,5 +101,52 @@
         "startingArmy": {}
       }
     }
+  },
+  {
+    "username": "617965315166437390",
+    "discordId": "617965315166437390",
+    "discord_username": "sangington#0",
+    "event": "Saga + Box of Greed",
+    "warlord": "Tavis Jape",
+    "display_name": "Sangington - Delta Cubes",
+    "timestamp": "2026-12-01T03:19:58.896Z",
+    "cardList": {
+      "Character": {
+        "count": 25,
+        "mainDeck": {
+          "Shambling Horror": 2,
+          "Veteran Bowman": 2,
+          "Bikram Bullstrength": 2,
+          "Blitzer": 1,
+          "Demon of Kvar": 2,
+          "Flame Jester": 3,
+          "Hinterlands Griffon": 2,
+          "R'Veeka": 2,
+          "Toren Yscar": 3
+        },
+        "startingArmy": {
+          "Brine Fiend": 3,
+          "Shambling Horror": 1,
+          "Tavis Jape": 1,
+          "Veteran Bowman": 1
+        }
+      },
+      "Action": {
+        "count": 25,
+        "mainDeck": {
+          "Divine Respite": 3,
+          "Epic Judgment": 3,
+          "Invoke the Storm": 3,
+          "Kor's Patience": 3,
+          "Mass Blessing": 3,
+          "Minor Miracle": 1,
+          "Pin Down": 2,
+          "Soothing Waters": 2,
+          "Stolen Destiny": 3,
+          "Wither": 2
+        },
+        "startingArmy": {}
+      }
+    }
   }
 ]
