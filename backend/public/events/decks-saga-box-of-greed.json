@@ -199,5 +199,59 @@
         "startingArmy": {}
       }
     }
+  },
+  {
+    "username": "609237331320373249",
+    "discordId": "609237331320373249",
+    "discord_username": "mynameis_kofax#0",
+    "event": "Saga + Box of Greed",
+    "warlord": "Stonefist Gargoyle",
+    "display_name": "Kofax",
+    "timestamp": "2026-12-01T04:10:31.866Z",
+    "cardList": {
+      "Character": {
+        "count": 17,
+        "mainDeck": {
+          "Sunforge Smith": 2,
+          "Mentor": 1,
+          "Nilrem": 3,
+          "Opal Gargoyle": 3,
+          "Toren Yscar": 2
+        },
+        "startingArmy": {
+          "Stonefist Gargoyle": 1,
+          "Sunforge Smith": 1,
+          "Tinker": 1,
+          "Tunnel Vanguard": 3
+        }
+      },
+      "Action": {
+        "count": 20,
+        "mainDeck": {
+          "Arcane Approach": 3,
+          "Crush": 2,
+          "Divine Barrier": 3,
+          "Heroic Confrontation": 3,
+          "Mass Blessing": 3,
+          "Spiritual Weapon": 3,
+          "Tide Turner": 3
+        },
+        "startingArmy": {}
+      },
+      "Item": {
+        "count": 13,
+        "mainDeck": {
+          "Ardian Greathawk": 2,
+          "Bardiche": 3,
+          "Bruntor's Helm": 1,
+          "Griffon of Andover": 2,
+          "Myerdeth Mare": 2,
+          "Rockarm": 1,
+          "Scale Mail": 1,
+          "Sunseeker's Goggles": 1
+        },
+        "startingArmy": {}
+      }
+    }
   }
 ]
