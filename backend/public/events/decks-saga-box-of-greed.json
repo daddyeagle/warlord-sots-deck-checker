@@ -1,1 +1,56 @@
-[]
+[
+  {
+    "username": "307709338250903552",
+    "discordId": "307709338250903552",
+    "discord_username": "themelyk#0",
+    "event": "Saga + Box of Greed",
+    "warlord": "Z'adok, Prey Herder",
+    "display_name": "TheMelyK",
+    "timestamp": "2026-12-01T00:35:48.598Z",
+    "cardList": {
+      "Character": {
+        "count": 25,
+        "mainDeck": {
+          "Shambling Horror": 1,
+          "Bikram Bullstrength": 3,
+          "Blitzer": 1,
+          "Master Dresden": 3,
+          "R'Veeka": 2,
+          "Recruiter of Misear": 2,
+          "Shadowreaver": 3,
+          "Toren Yscar": 2,
+          "Veteran Bowman": 2
+        },
+        "startingArmy": {
+          "Brine Fiend": 3,
+          "Shambling Horror": 2,
+          "Z'adok, Prey Herder": 1
+        }
+      },
+      "Action": {
+        "count": 17,
+        "mainDeck": {
+          "Arcane Approach": 2,
+          "Assassin's Strike": 2,
+          "Conjure Storm": 3,
+          "Crypt Wine": 3,
+          "Incinerate": 3,
+          "Rapid Dash": 2,
+          "Slash and Lunge": 2
+        },
+        "startingArmy": {}
+      },
+      "Item": {
+        "count": 8,
+        "mainDeck": {
+          "Black Steel Dagger": 2,
+          "Cloak of Flight": 1,
+          "Cloudracer": 1,
+          "Fatestring Bow": 2,
+          "Revenger": 2
+        },
+        "startingArmy": {}
+      }
+    }
+  }
+]
