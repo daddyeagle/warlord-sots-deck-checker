@@ -19,5 +19,15 @@
     "keepAllDecks": true,
     "requiredTextFieldLabel": "Charity Brawl",
     "requiredTextFieldPlaceholder": "Charity Brawl"
+  },
+  {
+    "eventName": "Saga + Box of Greed",
+    "ruleset": "Saga + Box of Greed",
+    "startDate": "2026-11-30",
+    "endDate": "2026-12-03",
+    "decklistFile": "decks-saga-box-of-greed.json",
+    "submissionFile": "saga-box-of-greed.json",
+    "hidden": false,
+    "keepAllDecks": false
   }
 ]
