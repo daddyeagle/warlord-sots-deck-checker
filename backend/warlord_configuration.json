@@ -139,7 +139,7 @@
         "sets": [],
         "rarities": []
       },
-      "hidden": false,
+      "hidden": true,
       "allowAnySetWarlord": false,
       "reserved": [],
       "epic": []
@@ -171,7 +171,7 @@
         "sets": [],
         "rarities": []
       },
-      "hidden": false,
+      "hidden": true,
       "requiresUnifiedFaction": true,
       "fullBypass": true,
       "allowAnySetWarlord": false,
@@ -245,7 +245,7 @@
       "violationLimits": {
         "cardCopy": 100
       },
-      "hidden": false,
+      "hidden": true,
       "requiredEventTextField": {
         "label": "Username",
         "placeholder": "Charity Brawl"
@@ -277,16 +277,11 @@
         "sets": [],
         "rarities": []
       },
-      "reserved": {
-        "names": [],
-        "sets": []
-      },
-      "epic": {
-        "names": [],
-        "sets": []
-      },
-      "violationLimits": {},
-      "hidden": false
+      "reserved": [],
+      "epic": [],
+      "hidden": false,
+      "requiresUnifiedFaction": false,
+      "fullBypass": false
     }
   },
   "warlordExceptions": [
