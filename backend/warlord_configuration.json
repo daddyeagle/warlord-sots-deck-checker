@@ -112,7 +112,7 @@
       }
     },
     "Template 1": {
-      "name": "Kerebrus",
+      "name": "Saga + BOG",
       "warlordCount": 1,
       "saRequiredSlots": [
         {
@@ -131,7 +131,8 @@
       "requiresUnifiedFaction": false,
       "fullBypass": false,
       "editions": [
-        "Saga"
+        "Saga",
+        "Box of Greed"
       ],
       "restricted": {
         "names": [],
@@ -139,7 +140,7 @@
         "rarities": []
       },
       "hidden": false,
-      "allowAnySetWarlord": true,
+      "allowAnySetWarlord": false,
       "reserved": [],
       "epic": []
     },
@@ -251,6 +252,41 @@
       },
       "requiresUnifiedFaction": false,
       "fullBypass": false
+    },
+    "Saga + Box of Greed": {
+      "name": "Saga + Box of Greed",
+      "warlordCount": 1,
+      "saRequiredSlots": [
+        {
+          "level": 1,
+          "count": 3
+        },
+        {
+          "level": 2,
+          "count": 2
+        }
+      ],
+      "maxCopies": 3,
+      "maxEpicCopies": 1,
+      "minTotalDeck": 50,
+      "checkMainDeckFaction": false,
+      "allowAnySetWarlord": false,
+      "editions": [],
+      "restricted": {
+        "names": [],
+        "sets": [],
+        "rarities": []
+      },
+      "reserved": {
+        "names": [],
+        "sets": []
+      },
+      "epic": {
+        "names": [],
+        "sets": []
+      },
+      "violationLimits": {},
+      "hidden": false
     }
   },
   "warlordExceptions": [
@@ -474,6 +510,7 @@
   ],
   "defaultRuleset": "December Ancients+",
   "rulesetOrder": [
+    "Saga + Box of Greed",
     "Saga",
     "Ancients",
     "Template 2",
