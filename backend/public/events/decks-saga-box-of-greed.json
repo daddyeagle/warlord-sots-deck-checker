@@ -52,5 +52,54 @@
         "startingArmy": {}
       }
     }
+  },
+  {
+    "username": "744645938546475159",
+    "discordId": "744645938546475159",
+    "discord_username": "russel2525#0",
+    "event": "Saga + Box of Greed",
+    "warlord": "Ar'tek",
+    "display_name": "Russel",
+    "timestamp": "2026-12-01T01:38:49.274Z",
+    "cardList": {
+      "Character": {
+        "count": 19,
+        "mainDeck": {
+          "Toren Yscar": 2,
+          "Shadowreaver": 3,
+          "Sethusk": 3,
+          "Nog, Pog, and Snivels": 2,
+          "Nemtok": 3
+        },
+        "startingArmy": {
+          "Ar'tek": 1,
+          "Bear Legion Recruit": 3,
+          "'Mad' Pat Carrik": 2
+        }
+      },
+      "Action": {
+        "count": 25,
+        "mainDeck": {
+          "Noble Sacrifice": 3,
+          "The Quick and the Dead": 3,
+          "Obliterate": 3,
+          "Massacre": 3,
+          "Loyalty's Reward": 3,
+          "Lights of Revealing Sword": 2,
+          "Final Farewell": 3,
+          "Epic Donnybrook": 3,
+          "Crush": 2
+        },
+        "startingArmy": {}
+      },
+      "Item": {
+        "count": 6,
+        "mainDeck": {
+          "Steelforge Regalia": 3,
+          "Deverenus' Axe": 3
+        },
+        "startingArmy": {}
+      }
+    }
   }
 ]
