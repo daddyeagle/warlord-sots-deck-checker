@@ -253,5 +253,61 @@
         "startingArmy": {}
       }
     }
+  },
+  {
+    "username": "177273296843309057",
+    "discordId": "177273296843309057",
+    "discord_username": "jormunganduur#0",
+    "event": "Saga + Box of Greed",
+    "warlord": "Biana the Mystical",
+    "display_name": "Jorgrym",
+    "timestamp": "2026-12-01T04:24:27.659Z",
+    "cardList": {
+      "Character": {
+        "count": 25,
+        "mainDeck": {
+          "Justinian": 1,
+          "Bikram Bullstrength": 3,
+          "Toren Yscar": 3,
+          "Shadowreaver": 3,
+          "Blitzer": 1,
+          "Dreadfang": 1,
+          "Swiftcloud": 2,
+          "Brightwing": 1,
+          "Kingslayer": 1,
+          "Blackwind": 1,
+          "Rotwing": 1,
+          "Verdigris": 1
+        },
+        "startingArmy": {
+          "Genecourt Initiate": 3,
+          "Justinian": 2,
+          "Biana the Mystical": 1
+        }
+      },
+      "Item": {
+        "count": 11,
+        "mainDeck": {
+          "Figurine of Wonder": 3,
+          "Cyldragen's Tome": 3,
+          "Storm Shard": 1,
+          "Necklace of Spell Storing": 3,
+          "Kaballite Regalia": 1
+        },
+        "startingArmy": {}
+      },
+      "Action": {
+        "count": 14,
+        "mainDeck": {
+          "Glaciate": 3,
+          "Heaven's Wrath": 2,
+          "Arcane Approach": 3,
+          "Grave Exchange": 2,
+          "Magic Missiles": 1,
+          "Epic Evocation": 3
+        },
+        "startingArmy": {}
+      }
+    }
   }
 ]
