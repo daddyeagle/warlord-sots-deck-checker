@@ -724,5 +724,59 @@
         "startingArmy": {}
       }
     }
+  },
+  {
+    "username": "106211008812437504",
+    "discordId": "106211008812437504",
+    "discord_username": "oremm#0",
+    "event": "Saga + Box of Greed",
+    "warlord": "Anacaona",
+    "display_name": "Oremm",
+    "timestamp": "2026-12-02T05:06:51.780Z",
+    "cardList": {
+      "Character": {
+        "count": 25,
+        "mainDeck": {
+          "Recruiter of Misear": 3,
+          "Master Dresden": 3,
+          "Shadowreaver": 3,
+          "Toren Yscar": 3,
+          "Verdigris": 1,
+          "Blackwind": 1,
+          "Dreadfang": 1,
+          "Swiftcloud": 2,
+          "Kingslayer": 1,
+          "Brightwing": 1
+        },
+        "startingArmy": {
+          "Brine Fiend": 3,
+          "Tyren Ruskin": 1,
+          "Mephit": 1,
+          "Anacaona": 1
+        }
+      },
+      "Item": {
+        "count": 8,
+        "mainDeck": {
+          "Storm Shard": 1,
+          "Kor's Aegis": 2,
+          "FireReign Idol": 3,
+          "Ring of the Savant": 2
+        },
+        "startingArmy": {}
+      },
+      "Action": {
+        "count": 17,
+        "mainDeck": {
+          "Dissolve": 2,
+          "Arcane Approach": 3,
+          "Divine Respite": 3,
+          "Treewalk": 3,
+          "Resurrection": 3,
+          "Mass Blessing": 3
+        },
+        "startingArmy": {}
+      }
+    }
   }
 ]
