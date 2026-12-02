@@ -673,5 +673,56 @@
         "startingArmy": {}
       }
     }
+  },
+  {
+    "username": "673010482755534868",
+    "discordId": "673010482755534868",
+    "discord_username": "drrandolphcarter#0",
+    "event": "Saga + Box of Greed",
+    "warlord": "Trevor Magson",
+    "display_name": "WesY",
+    "timestamp": "2026-12-02T04:26:10.709Z",
+    "cardList": {
+      "Character": {
+        "count": 19,
+        "mainDeck": {
+          "Aida": 1,
+          "Keen Eared Sentry": 3,
+          "Peyton Latham": 3,
+          "Toren Yscar": 3,
+          "Arika Ketchum": 3
+        },
+        "startingArmy": {
+          "Crownland Strategist": 2,
+          "TFK Brigand": 2,
+          "Aida": 1,
+          "Trevor Magson": 1
+        }
+      },
+      "Item": {
+        "count": 6,
+        "mainDeck": {
+          "Storm Shard": 1,
+          "Cloudracer": 3,
+          "Ardian Greathawk": 2
+        },
+        "startingArmy": {}
+      },
+      "Action": {
+        "count": 25,
+        "mainDeck": {
+          "Hunt From Above": 1,
+          "Curse of Greed": 3,
+          "Meet at the Inn!": 3,
+          "Pin Down": 3,
+          "Assassin's Arrow": 3,
+          "Assassin's Strike": 3,
+          "Crypt Wine": 3,
+          "Rapid Dash": 3,
+          "Swivel": 3
+        },
+        "startingArmy": {}
+      }
+    }
   }
 ]
