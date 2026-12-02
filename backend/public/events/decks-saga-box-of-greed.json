@@ -879,5 +879,55 @@
         "startingArmy": {}
       }
     }
+  },
+  {
+    "username": "686402688815988769",
+    "discordId": "686402688815988769",
+    "discord_username": "cathelisourking#0",
+    "event": "Saga + Box of Greed",
+    "warlord": "Feyd Rowan",
+    "display_name": "Dragonbane",
+    "timestamp": "2026-12-02T11:41:11.001Z",
+    "cardList": {
+      "Character": {
+        "count": 25,
+        "mainDeck": {
+          "Master Dresden": 3,
+          "Tresven": 3,
+          "Remorna": 3,
+          "Lord's Assailant": 3,
+          "Skitterleap": 3,
+          "Toren Yscar": 2,
+          "Callow Rowan": 2
+        },
+        "startingArmy": {
+          "Graveyard Librarian": 2,
+          "Corpse Crowd": 3,
+          "Feyd Rowan": 1
+        }
+      },
+      "Action": {
+        "count": 19,
+        "mainDeck": {
+          "Blast": 3,
+          "Crypt Wine": 3,
+          "Conjure Storm": 3,
+          "Heaven's Wrath": 3,
+          "Kor's Patience": 2,
+          "Stolen Destiny": 3,
+          "Assassin's Strike": 2
+        },
+        "startingArmy": {}
+      },
+      "Item": {
+        "count": 6,
+        "mainDeck": {
+          "Bloodsteed": 3,
+          "Necklace of Spell Storing": 2,
+          "Storm Shard": 1
+        },
+        "startingArmy": {}
+      }
+    }
   }
 ]
