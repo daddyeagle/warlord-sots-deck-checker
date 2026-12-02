@@ -1029,5 +1029,56 @@
         "startingArmy": {}
       }
     }
+  },
+  {
+    "username": "1437415900017070302",
+    "discordId": "1437415900017070302",
+    "discord_username": "judascradle1987#0",
+    "event": "Saga + Box of Greed",
+    "warlord": "Tavis Jape",
+    "display_name": "Judascradle",
+    "timestamp": "2026-12-02T20:49:28.982Z",
+    "cardList": {
+      "Character": {
+        "count": 25,
+        "mainDeck": {
+          "Shadowreaver": 3,
+          "Thunic Yeti": 3,
+          "Sand Fiend": 3,
+          "Toren Yscar": 3,
+          "Master Dresden": 3,
+          "R'Veeka": 3,
+          "Blitzer": 1
+        },
+        "startingArmy": {
+          "Tavis Jape": 1,
+          "Veteran Bowman": 2,
+          "Brine Fiend": 3
+        }
+      },
+      "Action": {
+        "count": 15,
+        "mainDeck": {
+          "Invoke the Storm": 1,
+          "Well Supplied": 2,
+          "Meet at the Inn!": 3,
+          "Epic Judgment": 3,
+          "Mass Blessing": 3,
+          "Divine Respite": 3
+        },
+        "startingArmy": {}
+      },
+      "Item": {
+        "count": 10,
+        "mainDeck": {
+          "Journal Entry": 2,
+          "Storm Shard": 1,
+          "Figurine of Protection": 3,
+          "Hod's Legacy": 1,
+          "Ring of the Savant": 3
+        },
+        "startingArmy": {}
+      }
+    }
   }
 ]
