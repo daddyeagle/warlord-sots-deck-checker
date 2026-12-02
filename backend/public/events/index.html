@@ -289,7 +289,7 @@
         let SA_CHARACTER_EXCEPTIONS = [];
         let FACTION_WILDCARD_NAMES = [];
 
-        const CARD_STATUS = { known: [], unknown: [] };
+        const CARD_STATUS = { known: ['cards.39701e30.json'], unknown: [] };
         const setCardDot = (color, title) => {
             let dot = document.getElementById('backup-card-dot');
             if (!dot) {
@@ -302,137 +302,7 @@
             dot.title = title;
         };
 
-        // Card data constants: resolve the newest available hashed card file.
-        async function getLatestCardDataUrl(options = {}) {
-            const baseUrl = "https://theaccordlands.com/assets/resources/";
-            const forceNoCache = options.forceNoCache === true;
-            const knownCardFiles = [
-                // Newest first: add new hashed file names at the top.
-                "cards.95b25c95.json",
-                "cards.3586065d.json",
-                "cards.0ecc768d.json",
-                "cards.e70a1eb5.json",
-                "cards.76f06328.json",
-                "cards.38a524ad.json",
-                "cards.e1d32a9e.json",
-                "cards.253921fb.json",
-                "cards.725ee9dd.json",
-                "cards.json"
-            ];
-
-            const isJsonContentType = (contentType) =>
-                typeof contentType === 'string' && contentType.toLowerCase().includes('application/json');
-
-            const extractCardFiles = (text) => {
-                const files = [];
-                if (!text || typeof text !== 'string') return files;
-                const matches = text.match(/cards(?:\.[a-f0-9]{6,})?\.json/gi) || [];
-                const seen = new Set();
-                for (const match of matches) {
-                    const file = match.toLowerCase();
-                    if (!seen.has(file)) {
-                        seen.add(file);
-                        files.push(file);
-                    }
-                }
-                return files;
-            };
-
-            const fetchText = async (url) => {
-                try {
-                    const target = forceNoCache ? `${url}${url.includes('?') ? '&' : '?'}_=${Date.now()}` : url;
-                    const res = await fetch(target, {
-                        cache: forceNoCache ? 'no-store' : 'default',
-                        headers: forceNoCache ? { 'Cache-Control': 'no-cache' } : undefined
-                    });
-                    if (!res.ok) return null;
-                    return await res.text();
-                } catch (_) {
-                    return null;
-                }
-            };
-
-            const inspectCandidate = async (fileName) => {
-                const url = baseUrl + fileName;
-                try {
-                    const head = await fetch(url, {
-                        method: 'HEAD',
-                        cache: 'no-store',
-                        headers: { 'Cache-Control': 'no-cache' }
-                    });
-                    if (head.ok) {
-                        const contentType = head.headers.get('content-type');
-                        if (!isJsonContentType(contentType)) return null;
-                        const modified = Date.parse(head.headers.get('last-modified') || '') || 0;
-                        return { url, modified };
-                    }
-                } catch (_) {
-                    // Some hosts block HEAD; fall through to GET validation.
-                }
-
-                try {
-                    const get = await fetch(url, {
-                        cache: 'no-store',
-                        headers: { 'Cache-Control': 'no-cache' }
-                    });
-                    if (!get.ok) return null;
-                    const contentType = get.headers.get('content-type');
-                    if (!isJsonContentType(contentType)) return null;
-                    const modified = Date.parse(get.headers.get('last-modified') || '') || 0;
-                    return { url, modified };
-                } catch (_) {
-                    return null;
-                }
-            };
-
-            const candidateSources = [
-                baseUrl,
-                `${baseUrl}index.html`,
-                `${baseUrl}manifest.json`,
-                `${baseUrl}asset-manifest.json`,
-                "https://theaccordlands.com/manifest.json",
-                "https://theaccordlands.com/asset-manifest.json"
-            ];
-
-            const discoveredFiles = [];
-            for (const sourceUrl of candidateSources) {
-                const text = await fetchText(sourceUrl);
-                if (text) {
-                    discoveredFiles.push(...extractCardFiles(text));
-                }
-            }
-
-            CARD_STATUS.known = knownCardFiles;
-            CARD_STATUS.unknown = [...new Set(discoveredFiles)].filter(f => !knownCardFiles.includes(f));
-
-            const orderedCandidates = [];
-            const seenCandidates = new Set();
-            for (const file of [...discoveredFiles, ...knownCardFiles]) {
-                if (!seenCandidates.has(file)) {
-                    seenCandidates.add(file);
-                    orderedCandidates.push(file);
-                }
-            }
-
-            if (orderedCandidates.length > 0) {
-                const inspected = await Promise.all(orderedCandidates.map(inspectCandidate));
-                const valid = inspected
-                    .map((value, index) => value ? { ...value, priority: index } : null)
-                    .filter(Boolean);
-
-                if (valid.length > 0) {
-                    valid.sort((a, b) => {
-                        if (b.modified !== a.modified) return b.modified - a.modified;
-                        return a.priority - b.priority;
-                    });
-                    return valid[0].url;
-                }
-            }
-
-            return baseUrl + knownCardFiles[0];
-        }
-
-        let CARD_DATA_URL = null;
+        const CARD_DATA_URL = "https://theaccordlands.com/assets/resources/cards.39701e30.json";
         const LOCAL_CARDS_URL = getBackendUrl() + "/api/cards";
         const CONFIG_DATA_URL = getBackendUrl() + "/api/config";
         // Use the same event list URL logic as index.html
@@ -466,23 +336,18 @@
 
         const loadAppData = async (retries = 3, delay = 1000, forceNoCache = false) => {
             async function fetchLatestCardData(cardFetchOpts) {
-                // Dynamically resolve the latest remote card data file URL first.
-                if (!CARD_DATA_URL) {
-                    CARD_DATA_URL = await getLatestCardDataUrl({ forceNoCache: true });
-                }
                 let response = null;
                 try {
                     response = await fetch(CARD_DATA_URL, cardFetchOpts);
                 } catch (err) {
-                    console.warn("Primary remote card fetch failed, trying refreshed remote URL.", err);
+                    console.warn("Remote card fetch failed; retrying the configured card URL.", err);
                 }
 
                 if (!response || !response.ok) {
-                    CARD_DATA_URL = await getLatestCardDataUrl({ forceNoCache: true });
                     try {
                         response = await fetch(CARD_DATA_URL, cardFetchOpts);
                     } catch (err) {
-                        console.warn("Refreshed remote card fetch failed, falling back to backend card data.", err);
+                        console.warn("Remote card retry failed, falling back to backend card data.", err);
                     }
                 }
 
