@@ -929,5 +929,56 @@
         "startingArmy": {}
       }
     }
+  },
+  {
+    "username": "280780423213219840",
+    "discordId": "280780423213219840",
+    "discord_username": "feliperabi#0",
+    "event": "Saga + Box of Greed",
+    "warlord": "Ar'tek",
+    "display_name": "FelipeRabi",
+    "timestamp": "2026-12-02T13:19:20.416Z",
+    "cardList": {
+      "Character": {
+        "count": 18,
+        "mainDeck": {
+          "Nog, Pog, and Snivels": 3,
+          "Nemtok": 3,
+          "Sethusk": 3,
+          "Muddflek": 3
+        },
+        "startingArmy": {
+          "Gunda": 3,
+          "Novice Pyro": 2,
+          "Ar'tek": 1
+        }
+      },
+      "Item": {
+        "count": 9,
+        "mainDeck": {
+          "Storm Shard": 1,
+          "Silversteel Gauntlets": 1,
+          "Nothrog S'sike": 2,
+          "Spellblocker": 1,
+          "Sunseeker's Goggles": 1,
+          "Deverenus' Axe": 3
+        },
+        "startingArmy": {}
+      },
+      "Action": {
+        "count": 23,
+        "mainDeck": {
+          "Berserk": 2,
+          "Stolen Destiny": 3,
+          "Meet at the Inn!": 3,
+          "Lights of Revealing Sword": 3,
+          "Heroic Confrontation": 3,
+          "Epic Donnybrook": 3,
+          "Massacre": 3,
+          "Obliterate": 3
+        },
+        "startingArmy": {}
+      }
+    }
   }
 ]
