@@ -778,5 +778,56 @@
         "startingArmy": {}
       }
     }
+  },
+  {
+    "username": "390370445549109249",
+    "discordId": "390370445549109249",
+    "discord_username": "mith_x1013#0",
+    "event": "Saga + Box of Greed",
+    "warlord": "Feyd Rowan",
+    "display_name": "Mith",
+    "timestamp": "2026-12-02T05:29:22.101Z",
+    "cardList": {
+      "Character": {
+        "count": 25,
+        "mainDeck": {
+          "Graveyard Librarian": 1,
+          "Tybast": 3,
+          "Tyyphera": 3,
+          "Goldengrove Mage": 3,
+          "Skitterleap": 3,
+          "Mistress Allandra": 1,
+          "Callow Rowan": 2,
+          "Toren Yscar": 3
+        },
+        "startingArmy": {
+          "Feyd Rowan": 1,
+          "Corpse Crowd": 3,
+          "Graveyard Librarian": 2
+        }
+      },
+      "Action": {
+        "count": 23,
+        "mainDeck": {
+          "Glimmer": 3,
+          "Glaciate": 3,
+          "Heaven's Wrath": 3,
+          "Meet at the Inn!": 3,
+          "Icy Surge": 1,
+          "Melt Metal": 3,
+          "Darkflame Bolts": 1,
+          "Venom Vines": 3,
+          "Back Alley Tavern": 3
+        },
+        "startingArmy": {}
+      },
+      "Item": {
+        "count": 2,
+        "mainDeck": {
+          "Nehil": 2
+        },
+        "startingArmy": {}
+      }
+    }
   }
 ]
