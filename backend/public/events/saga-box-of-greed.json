@@ -42,14 +42,6 @@
       "timestamp": "2026-12-01T04:24:27.659Z"
     },
     {
-      "warlord": "Z'adok, Prey Herder",
-      "username": "225075257822674944",
-      "discordId": "225075257822674944",
-      "discord_username": "oeagle#0",
-      "display_name": "daddy_eagle",
-      "timestamp": "2026-12-01T07:49:11.573Z"
-    },
-    {
       "warlord": "Church Enforcer Tancred",
       "username": "601032639452807178",
       "discordId": "601032639452807178",
@@ -88,6 +80,14 @@
       "discord_username": "fractal_159#0",
       "display_name": "Fractal",
       "timestamp": "2026-12-02T02:49:16.682Z"
+    },
+    {
+      "warlord": "Z'adok, Prey Herder",
+      "username": "225075257822674944",
+      "discordId": "225075257822674944",
+      "discord_username": "oeagle#0",
+      "display_name": "daddy_eagle",
+      "timestamp": "2026-12-02T02:54:58.873Z"
     }
   ]
 }
