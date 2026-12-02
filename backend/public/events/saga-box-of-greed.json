@@ -2,14 +2,6 @@
   "eventName": "Saga + Box of Greed",
   "submissions": [
     {
-      "warlord": "Z'adok, Prey Herder",
-      "username": "307709338250903552",
-      "discordId": "307709338250903552",
-      "discord_username": "themelyk#0",
-      "display_name": "TheMelyK",
-      "timestamp": "2026-12-01T00:35:48.598Z"
-    },
-    {
       "warlord": "Ar'tek",
       "username": "744645938546475159",
       "discordId": "744645938546475159",
@@ -80,6 +72,14 @@
       "discord_username": "fox.and.otter_19171#0",
       "display_name": "fox.n.otter",
       "timestamp": "2026-12-02T01:58:58.129Z"
+    },
+    {
+      "warlord": "Taoth",
+      "username": "307709338250903552",
+      "discordId": "307709338250903552",
+      "discord_username": "themelyk#0",
+      "display_name": "TheMelyK",
+      "timestamp": "2026-12-02T02:00:04.618Z"
     }
   ]
 }
