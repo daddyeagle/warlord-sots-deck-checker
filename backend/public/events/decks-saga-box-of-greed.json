@@ -829,5 +829,55 @@
         "startingArmy": {}
       }
     }
+  },
+  {
+    "username": "289532101194153985",
+    "discordId": "289532101194153985",
+    "discord_username": "rayneblythewood#0",
+    "event": "Saga + Box of Greed",
+    "warlord": "Fasolt",
+    "display_name": "Rayne Blythewood",
+    "timestamp": "2026-12-02T05:46:15.133Z",
+    "cardList": {
+      "Character": {
+        "count": 25,
+        "mainDeck": {
+          "R'Veeka": 3,
+          "Bikram Bullstrength": 3,
+          "Tyren Ruskin": 3,
+          "Starbinder": 3,
+          "Jubilant Hatchling": 3,
+          "Flame Jester": 3,
+          "Toren Yscar": 1
+        },
+        "startingArmy": {
+          "Sutek Slimefang": 3,
+          "Shambling Horror": 1,
+          "Mephit": 1,
+          "Fasolt": 1
+        }
+      },
+      "Item": {
+        "count": 4,
+        "mainDeck": {
+          "Storm Shard": 1,
+          "Deverenus' Axe": 3
+        },
+        "startingArmy": {}
+      },
+      "Action": {
+        "count": 21,
+        "mainDeck": {
+          "Prime Positioning": 3,
+          "Lights of Revealing Sword": 3,
+          "Tide Turner": 3,
+          "Meet at the Inn!": 3,
+          "Epic Donnybrook": 3,
+          "Crush": 3,
+          "Arcane Approach": 3
+        },
+        "startingArmy": {}
+      }
+    }
   }
 ]
