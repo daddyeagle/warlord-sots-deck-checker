@@ -79,6 +79,9 @@ app.get('/api/all-decks', (req, res) => {
 async function updateCardDatabase() {
   try {
     const response = await axios.get(CARDS_REMOTE_URL, { timeout: 10000 });
+    if (!Array.isArray(response.data) || response.data.length === 0) {
+      throw new Error('Remote card database is not a non-empty array');
+    }
     fs.mkdirSync(path.dirname(CARDS_LOCAL_PATH), { recursive: true });
     fs.writeFileSync(CARDS_LOCAL_PATH, JSON.stringify(response.data, null, 2), 'utf8');
     console.log(`Card database updated from remote source: ${CARDS_REMOTE_URL}`);

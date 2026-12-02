@@ -14,7 +14,7 @@ const cards = [
   { name: 'Outside Card', type: 'Action', editions: ['Other'], printInfos: [] }
 ];
 
-async function loadChecker(page, ruleset) {
+async function loadChecker(page, ruleset, cardFetch) {
   const html = fs.readFileSync(path.join(__dirname, '../public', page), 'utf8');
   const script = html.match(/<script type="module">([\s\S]*?)<\/script>/)[1];
   const element = () => ({
@@ -43,19 +43,19 @@ async function loadChecker(page, ruleset) {
   const config = { rulesets: { test: ruleset } };
   const fetch = async url => {
     if (url.endsWith('/api/auth/success')) return { ok: false };
-    if (url === 'https://example.test/cards.json') return { ok: true, json: async () => cards };
+    if (url.endsWith('/api/cards') || url.endsWith('/events/Carddata.json')) {
+      return cardFetch ? cardFetch(url) : { ok: true, json: async () => cards };
+    }
     if (url.includes('/api/config?')) return { ok: true, json: async () => config };
     if (url.includes('/events/event_list.json?')) return { ok: true, json: async () => [] };
     throw new Error(`Unexpected request: ${url}`);
   };
   const context = vm.createContext({ window, document, fetch, console, setTimeout });
   vm.runInContext(`${script}
-    CARD_DATA_URL = 'https://example.test/cards.json';
-    CARD_STATUS.known = ['cards.json'];
     globalThis.checker = { loadAppData, isEditionLegal, checkRestrictions, getCard: name => cardDatabase[name] };
   `, context, { filename: page });
-  assert.equal(await context.checker.loadAppData(1), true);
-  return { checker: context.checker, window, elements };
+  const loaded = await context.checker.loadAppData(1);
+  return { checker: context.checker, window, elements, loaded };
 }
 
 for (const page of ['index.html', 'events/index.html']) {
@@ -66,7 +66,8 @@ for (const page of ['index.html', 'events/index.html']) {
       saRequiredSlots: [],
       restricted: { names: [], sets: [], rarities: [] }
     };
-    const { checker, window, elements } = await loadChecker(page, ruleset);
+    const { checker, window, elements, loaded } = await loadChecker(page, ruleset);
+    assert.equal(loaded, true);
     const setCard = checker.getCard('setcard');
     const editionCard = checker.getCard('editioncard');
     const outsideCard = checker.getCard('outsidecard');
@@ -94,5 +95,69 @@ for (const page of ['index.html', 'events/index.html']) {
     ruleset.restricted.rarities = ['Rare'];
     ruleset.restricted.sets = ['Other Set'];
     assert.equal(checker.checkRestrictions([setCard], ruleset, ruleset.editions).pass, false);
+  });
+
+  test(`${page}: uses backend card data without requesting external URLs`, async () => {
+    const requests = [];
+    const { loaded, checker } = await loadChecker(page, {}, url => {
+      requests.push(url);
+      return { ok: true, json: async () => cards };
+    });
+    assert.equal(loaded, true);
+    assert.equal(checker.getCard('leader').name, 'Leader');
+    assert.deepEqual(requests.map(url => new URL(url).pathname), ['/api/cards']);
+  });
+
+  test(`${page}: loads the bundled card database`, async () => {
+    const bundledCards = JSON.parse(fs.readFileSync(path.join(__dirname, '../public/events/Carddata.json'), 'utf8'));
+    const { loaded, checker } = await loadChecker(page, {}, () => ({
+      ok: true, json: async () => bundledCards
+    }));
+    assert.equal(loaded, true);
+    assert.ok(checker.getCard('gothak'));
+  });
+
+  for (const failure of ['network', 'invalid-json', 'invalid-data']) {
+    test(`${page}: uses bundled cards when backend returns ${failure}`, async () => {
+      const requests = [];
+      const { loaded, checker } = await loadChecker(page, {}, url => {
+        requests.push(url);
+        if (url.endsWith('/events/Carddata.json')) return { ok: true, json: async () => cards };
+        if (failure === 'network') throw new Error('Network unavailable');
+        if (failure === 'invalid-json') return { ok: true, json: async () => { throw new SyntaxError('Not JSON'); } };
+        return { ok: true, json: async () => [] };
+      });
+      assert.equal(loaded, true);
+      assert.equal(checker.getCard('leader').name, 'Leader');
+      assert.deepEqual(requests.map(url => new URL(url).pathname), ['/api/cards', '/events/Carddata.json']);
+    });
+  }
+
+  test('card refresh rejects HTML without overwriting cached cards', async () => {
+    const source = fs.readFileSync(path.join(__dirname, '../index.js'), 'utf8');
+    const updateFunction = source.match(/async function updateCardDatabase\(\) \{[\s\S]*?\n\}/)[0];
+    const writes = [];
+    const errors = [];
+    const context = vm.createContext({
+      axios: { get: async () => ({ data: '<html>Not card data</html>' }) },
+      fs: { mkdirSync() {}, writeFileSync: (...args) => writes.push(args) },
+      path,
+      CARDS_REMOTE_URL: 'https://example.test/cards.json',
+      CARDS_LOCAL_PATH: '/cards/cards.json',
+      console: { log() {}, error: (...args) => errors.push(args) }
+    });
+    vm.runInContext(`${updateFunction}\nglobalThis.update = updateCardDatabase;`, context);
+    await context.update();
+    assert.equal(writes.length, 0);
+    assert.equal(errors.length, 1);
+    context.axios.get = async () => ({ data: cards });
+    await context.update();
+    assert.equal(writes.length, 1);
+    assert.equal(JSON.parse(writes[0][1]).length, cards.length);
+  });
+
+  test(`${page}: reports failure if both card sources fail`, async () => {
+    const { loaded } = await loadChecker(page, {}, () => ({ ok: false, status: 503 }));
+    assert.equal(loaded, false);
   });
 }

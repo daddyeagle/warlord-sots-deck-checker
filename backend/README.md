@@ -27,6 +27,11 @@ shows its label and value alongside that deck's player information.
 
 ## Setup
 
+Both deck checker pages load cards from `/api/cards`. The backend refreshes its
+local copy from The Accordlands at startup and every 48 hours, and uses the
+bundled `public/events/Carddata.json` if no downloaded copy is available. If
+the upstream card file is renamed, update `CARDS_REMOTE_URL` in `index.js`.
+
 1. Copy `.env.example` to `.env` and fill in your Discord app credentials:
    - `DISCORD_CLIENT_ID`
    - `DISCORD_CLIENT_SECRET`

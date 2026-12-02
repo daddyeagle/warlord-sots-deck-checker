@@ -289,7 +289,6 @@
         let SA_CHARACTER_EXCEPTIONS = [];
         let FACTION_WILDCARD_NAMES = [];
 
-        const CARD_STATUS = { known: ['cards.39701e30.json'], unknown: [] };
         const setCardDot = (color, title) => {
             let dot = document.getElementById('backup-card-dot');
             if (!dot) {
@@ -302,7 +301,6 @@
             dot.title = title;
         };
 
-        const CARD_DATA_URL = "https://theaccordlands.com/assets/resources/cards.39701e30.json";
         const LOCAL_CARDS_URL = getBackendUrl() + "/api/cards";
         const CONFIG_DATA_URL = getBackendUrl() + "/api/config";
         // Use the same event list URL logic as index.html
@@ -336,56 +334,23 @@
 
         const loadAppData = async (retries = 3, delay = 1000, forceNoCache = false) => {
             async function fetchLatestCardData(cardFetchOpts) {
-                let response = null;
                 try {
-                    response = await fetch(CARD_DATA_URL, cardFetchOpts);
+                    const response = await fetch(LOCAL_CARDS_URL, cardFetchOpts);
+                    if (!response.ok) throw new Error(`Card API returned ${response.status}`);
+                    const cards = await response.json();
+                    if (!Array.isArray(cards) || cards.length === 0) throw new Error("Card API returned invalid data");
+                    setCardDot('#22c55e', 'Card data loaded from backend');
+                    return cards;
                 } catch (err) {
-                    console.warn("Remote card fetch failed; retrying the configured card URL.", err);
+                    console.warn("Backend card data failed, trying bundled backup.", err);
                 }
-
-                if (!response || !response.ok) {
-                    try {
-                        response = await fetch(CARD_DATA_URL, cardFetchOpts);
-                    } catch (err) {
-                        console.warn("Remote card retry failed, falling back to backend card data.", err);
-                    }
-                }
-
-                if (response && response.ok) {
-                    const loadedFile = String(CARD_DATA_URL).split('/').pop().split('?')[0].toLowerCase();
-                    if (CARD_STATUS.known.includes(loadedFile) && CARD_STATUS.unknown.length === 0) {
-                        setCardDot('#22c55e', `Card data loaded from known file (${loadedFile})`);
-                    } else {
-                        const extra = CARD_STATUS.unknown.join(', ');
-                        console.warn(`Card file needs attention. Loaded: ${loadedFile}. Unlisted files found: ${extra || 'none'}. Add to knownCardFiles.`);
-                        setCardDot('#f59e0b', `Add to knownCardFiles: ${extra || loadedFile}`);
-                    }
-                    return await response.json();
-                }
-
-                // Remote failed: show a subtle dot so we know the card file name needs updating.
-                const showBackupDot = (source) => {
-                    console.warn(`Using backup card data (${source}). Remote card file may have been renamed.`);
-                    setCardDot('#f59e0b', `Using backup card data (${source})`);
-                };
-
-                // Fallback to backend-served local card data.
-                const localUrl = forceNoCache ? `${LOCAL_CARDS_URL}?_=${Date.now()}` : LOCAL_CARDS_URL;
-                try {
-                    const localResponse = await fetch(localUrl, cardFetchOpts);
-                    if (localResponse.ok) {
-                        showBackupDot('backend /api/cards');
-                        return await localResponse.json();
-                    }
-                } catch (err) {
-                    console.warn("Backend card data failed, trying Carddata.json.", err);
-                }
-
-                // Last resort: bundled static copy.
                 const backupResponse = await fetch(getBackendUrl() + "/events/Carddata.json", cardFetchOpts);
-                if (!backupResponse.ok) throw new Error("Failed to fetch card data file");
-                showBackupDot('Carddata.json');
-                return await backupResponse.json();
+                if (!backupResponse.ok) throw new Error(`Card backup returned ${backupResponse.status}`);
+                const cards = await backupResponse.json();
+                if (!Array.isArray(cards) || cards.length === 0) throw new Error("Card backup returned invalid data");
+                console.warn("Using bundled backup card data.");
+                setCardDot('#f59e0b', 'Using bundled backup card data');
+                return cards;
             }
 
             for (let i = 0; i < retries; i++) {
