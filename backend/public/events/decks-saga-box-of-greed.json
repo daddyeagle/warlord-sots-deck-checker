@@ -617,5 +617,61 @@
         "startingArmy": {}
       }
     }
+  },
+  {
+    "username": "333097080543379457",
+    "discordId": "333097080543379457",
+    "discord_username": "restomagus#0",
+    "event": "Saga + Box of Greed",
+    "warlord": "Archivist Myrina",
+    "display_name": "Restomagus",
+    "timestamp": "2026-12-02T04:12:08.782Z",
+    "cardList": {
+      "Character": {
+        "count": 25,
+        "mainDeck": {
+          "Justinian": 1,
+          "Cardinal Bromin": 3,
+          "Corinne Drac": 3,
+          "Duke Richter": 3,
+          "Ghed Bane": 2,
+          "Ghed Daucet": 2,
+          "Ghed Nuri": 2,
+          "Toren Yscar": 3
+        },
+        "startingArmy": {
+          "Ambitious Squire": 2,
+          "Archivist Myrina": 1,
+          "Genecourt Initiate": 1,
+          "Justinian": 2
+        }
+      },
+      "Item": {
+        "count": 9,
+        "mainDeck": {
+          "Deverenus' Axe": 2,
+          "Figurine of Protection": 2,
+          "Hod's Legacy": 1,
+          "Ring of the Savant": 2,
+          "Rockarm": 2
+        },
+        "startingArmy": {}
+      },
+      "Action": {
+        "count": 20,
+        "mainDeck": {
+          "Divine Respite": 3,
+          "Epic Judgment": 2,
+          "Invoke the Storm": 3,
+          "Mass Blessing": 3,
+          "Minor Miracle": 2,
+          "Obliterate": 1,
+          "Revitalizing Roots": 2,
+          "Soothing Waters": 3,
+          "Treewalk": 1
+        },
+        "startingArmy": {}
+      }
+    }
   }
 ]
