@@ -463,5 +463,58 @@
         "startingArmy": {}
       }
     }
+  },
+  {
+    "username": "1388986791079448577",
+    "discordId": "1388986791079448577",
+    "discord_username": "fox.and.otter_19171#0",
+    "event": "Saga + Box of Greed",
+    "warlord": "Sir Rallen",
+    "display_name": "fox.n.otter",
+    "timestamp": "2026-12-02T01:58:55.342Z",
+    "cardList": {
+      "Character": {
+        "count": 26,
+        "mainDeck": {
+          "Justinian": 2,
+          "Corinne Drac": 3,
+          "Sister Kiren": 3,
+          "Ghed Nuri": 3,
+          "Duke Richter": 3,
+          "Zaina": 3,
+          "Toren Yscar": 3
+        },
+        "startingArmy": {
+          "Genecourt Initiate": 3,
+          "Sir Rallen": 1,
+          "Justinian": 1,
+          "Freelance Cavalier": 1
+        }
+      },
+      "Action": {
+        "count": 24,
+        "mainDeck": {
+          "Assassin's Arrow": 3,
+          "Crypt Wine": 3,
+          "Courage from Faith": 3,
+          "Rapid Dash": 3,
+          "Pin Down": 3,
+          "Shadow Bolts": 2,
+          "Swivel": 2,
+          "Cunning Shot": 1,
+          "Viscous Goo": 2,
+          "Wither": 2
+        },
+        "startingArmy": {}
+      },
+      "Item": {
+        "count": 2,
+        "mainDeck": {
+          "Teufeltiger's Shroud": 1,
+          "Storm Shard": 1
+        },
+        "startingArmy": {}
+      }
+    }
   }
 ]
