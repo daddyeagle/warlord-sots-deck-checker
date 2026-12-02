@@ -980,5 +980,54 @@
         "startingArmy": {}
       }
     }
+  },
+  {
+    "username": "362404937679765505",
+    "discordId": "362404937679765505",
+    "discord_username": "thenorthcellkiller#0",
+    "event": "Saga + Box of Greed",
+    "warlord": "Fasolt",
+    "display_name": "The North Cell Killer",
+    "timestamp": "2026-12-02T14:37:30.556Z",
+    "cardList": {
+      "Character": {
+        "count": 17,
+        "mainDeck": {
+          "R'Veeka": 3,
+          "Toren Yscar": 3,
+          "Master Dresden": 3,
+          "Oracle of Kavara": 2
+        },
+        "startingArmy": {
+          "Fasolt": 1,
+          "Brine Fiend": 3,
+          "Tyren Ruskin": 1,
+          "Mephit": 1
+        }
+      },
+      "Action": {
+        "count": 24,
+        "mainDeck": {
+          "Pounce": 3,
+          "Prime Positioning": 3,
+          "Obliterate": 3,
+          "Lights of Revealing Sword": 3,
+          "Meet at the Inn!": 3,
+          "Epic Donnybrook": 3,
+          "Slow March": 3,
+          "Arcane Approach": 3
+        },
+        "startingArmy": {}
+      },
+      "Item": {
+        "count": 9,
+        "mainDeck": {
+          "Deverenus' Axe": 3,
+          "Shocksaber": 3,
+          "Nothrog S'sike": 3
+        },
+        "startingArmy": {}
+      }
+    }
   }
 ]
