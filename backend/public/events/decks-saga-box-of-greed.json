@@ -410,5 +410,58 @@
         "startingArmy": {}
       }
     }
+  },
+  {
+    "username": "97067161188564992",
+    "discordId": "97067161188564992",
+    "discord_username": "cscraf#0",
+    "event": "Saga + Box of Greed",
+    "warlord": "High Acolyte Hellene",
+    "display_name": "CScraf",
+    "timestamp": "2026-12-02T01:54:34.150Z",
+    "cardList": {
+      "Character": {
+        "count": 20,
+        "mainDeck": {
+          "Ghed Bane": 3,
+          "Corinne Drac": 3,
+          "Cardinal Bromin": 2,
+          "Ghed Daucet": 3,
+          "Duke Richter": 3
+        },
+        "startingArmy": {
+          "High Acolyte Hellene": 1,
+          "Ambitious Squire": 3,
+          "Church Inquisitor": 2
+        }
+      },
+      "Action": {
+        "count": 19,
+        "mainDeck": {
+          "Mass Blessing": 3,
+          "Minor Miracle": 1,
+          "Soothing Waters": 3,
+          "Massacre": 2,
+          "Arcane Approach": 2,
+          "Epic Judgment": 2,
+          "Heroic Confrontation": 3,
+          "Invoke the Storm": 3
+        },
+        "startingArmy": {}
+      },
+      "Item": {
+        "count": 11,
+        "mainDeck": {
+          "Bardiche": 1,
+          "Deverenus' Axe": 2,
+          "Griffon of Andover": 3,
+          "Hunting Staff": 2,
+          "The Dark Horse": 1,
+          "Bruntor's Helm": 1,
+          "Ring of the Savant": 1
+        },
+        "startingArmy": {}
+      }
+    }
   }
 ]
