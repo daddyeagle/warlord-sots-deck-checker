@@ -565,5 +565,57 @@
         "startingArmy": {}
       }
     }
+  },
+  {
+    "username": "335561433645449217",
+    "discordId": "335561433645449217",
+    "discord_username": "oldsammy#0",
+    "event": "Saga + Box of Greed",
+    "warlord": "Memoriam",
+    "display_name": "oldsammy",
+    "timestamp": "2026-12-02T04:07:10.240Z",
+    "cardList": {
+      "Character": {
+        "count": 25,
+        "mainDeck": {
+          "Sunforge Smith": 1,
+          "Anvil": 2,
+          "Beacon": 3,
+          "Destruction": 2,
+          "Frenzy": 3,
+          "Hazahk of Shadow": 3,
+          "Mentor": 2,
+          "Toren Yscar": 3
+        },
+        "startingArmy": {
+          "Memoriam": 1,
+          "Sunforge Smith": 2,
+          "Tunnel Vanguard": 3
+        }
+      },
+      "Item": {
+        "count": 9,
+        "mainDeck": {
+          "Deverenus' Axe": 1,
+          "Hod's Legacy": 2,
+          "Ring of the Savant": 1,
+          "Rockarm": 2,
+          "Strongarm Stout": 3
+        },
+        "startingArmy": {}
+      },
+      "Action": {
+        "count": 16,
+        "mainDeck": {
+          "Divine Respite": 3,
+          "Epic Judgment": 3,
+          "Mass Blessing": 3,
+          "Minor Miracle": 3,
+          "Soothing Waters": 3,
+          "Well Supplied": 1
+        },
+        "startingArmy": {}
+      }
+    }
   }
 ]
