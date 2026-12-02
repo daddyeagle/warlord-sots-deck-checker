@@ -513,5 +513,57 @@
         "startingArmy": {}
       }
     }
+  },
+  {
+    "username": "157708010095902720",
+    "discordId": "157708010095902720",
+    "discord_username": "fractal_159#0",
+    "event": "Saga + Box of Greed",
+    "warlord": "Feyd Rowan",
+    "display_name": "Fractal",
+    "timestamp": "2026-12-02T02:49:16.682Z",
+    "cardList": {
+      "Character": {
+        "count": 20,
+        "mainDeck": {
+          "Remorna": 3,
+          "Tyyphera": 3,
+          "Lord's Assailant": 3,
+          "Skitterleap": 3,
+          "Master Dresden": 2
+        },
+        "startingArmy": {
+          "Corpse Crowd": 3,
+          "Graveyard Librarian": 2,
+          "Feyd Rowan": 1
+        }
+      },
+      "Item": {
+        "count": 8,
+        "mainDeck": {
+          "Figurine of Wonder": 2,
+          "Bloodsteed": 3,
+          "Storm Shard": 1,
+          "Necklace of Spell Storing": 2
+        },
+        "startingArmy": {}
+      },
+      "Action": {
+        "count": 25,
+        "mainDeck": {
+          "Meet at the Inn!": 3,
+          "Flamelance": 3,
+          "Shadow Bolts": 3,
+          "Melt Metal": 1,
+          "Glaciate": 2,
+          "Incinerate": 2,
+          "Icy Surge": 2,
+          "Heaven's Wrath": 3,
+          "Crypt Wine": 3,
+          "Assassin's Strike": 3
+        },
+        "startingArmy": {}
+      }
+    }
   }
 ]
