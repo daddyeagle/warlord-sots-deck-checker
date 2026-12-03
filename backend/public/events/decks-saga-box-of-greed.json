@@ -1294,5 +1294,54 @@
         "startingArmy": {}
       }
     }
+  },
+  {
+    "username": "193190910329094144",
+    "discordId": "193190910329094144",
+    "discord_username": "shockgunn#0",
+    "event": "Saga + Box of Greed",
+    "warlord": "Tazian Dythanus",
+    "display_name": "Gunn",
+    "timestamp": "2026-12-03T02:37:32.926Z",
+    "cardList": {
+      "Character": {
+        "count": 25,
+        "mainDeck": {
+          "Graveyard Librarian": 1,
+          "Ciane": 3,
+          "Remorna": 3,
+          "Skitterleap": 3,
+          "Toren Yscar": 3,
+          "Tresven": 3,
+          "Veera and Bones": 3
+        },
+        "startingArmy": {
+          "Tazian Dythanus": 1,
+          "Graveyard Librarian": 2,
+          "Corpse Crowd": 3
+        }
+      },
+      "Action": {
+        "count": 21,
+        "mainDeck": {
+          "Arcane Approach": 3,
+          "Conjure Storm": 3,
+          "Epic Evocation": 3,
+          "Grave Exchange": 3,
+          "Icy Surge": 3,
+          "Incinerate": 3,
+          "Venom Vines": 3
+        },
+        "startingArmy": {}
+      },
+      "Item": {
+        "count": 4,
+        "mainDeck": {
+          "Bloodsteed": 3,
+          "Storm Shard": 1
+        },
+        "startingArmy": {}
+      }
+    }
   }
 ]
