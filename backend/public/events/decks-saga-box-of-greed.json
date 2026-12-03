@@ -1134,5 +1134,59 @@
         "startingArmy": {}
       }
     }
+  },
+  {
+    "username": "470316124966223873",
+    "discordId": "470316124966223873",
+    "discord_username": "iamiceman#0",
+    "event": "Saga + Box of Greed",
+    "warlord": "Tavis Jape",
+    "display_name": "Iceman",
+    "timestamp": "2026-12-03T02:01:03.738Z",
+    "cardList": {
+      "Character": {
+        "count": 25,
+        "mainDeck": {
+          "Veteran Bowman": 2,
+          "Thunic Yeti": 3,
+          "Bikram Bullstrength": 3,
+          "Blitzer": 1,
+          "R'Veeka": 2,
+          "Toren Yscar": 2,
+          "Stirges": 3,
+          "Master Dresden": 3
+        },
+        "startingArmy": {
+          "Tavis Jape": 1,
+          "Veteran Bowman": 1,
+          "Shambling Horror": 1,
+          "Brine Fiend": 3
+        }
+      },
+      "Item": {
+        "count": 10,
+        "mainDeck": {
+          "Storm Shard": 1,
+          "Hod's Legacy": 1,
+          "Luthlarius Regalia": 2,
+          "Deverenus' Axe": 2,
+          "Ardian Greathawk": 2,
+          "Ring of the Savant": 2
+        },
+        "startingArmy": {}
+      },
+      "Action": {
+        "count": 15,
+        "mainDeck": {
+          "Dissolve": 2,
+          "Divine Respite": 2,
+          "Treewalk": 2,
+          "Epic Judgment": 3,
+          "Mass Blessing": 3,
+          "Soothing Waters": 3
+        },
+        "startingArmy": {}
+      }
+    }
   }
 ]
