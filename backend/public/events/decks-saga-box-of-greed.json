@@ -1242,5 +1242,57 @@
         "startingArmy": {}
       }
     }
+  },
+  {
+    "username": "685269358745878529",
+    "discordId": "685269358745878529",
+    "discord_username": "grahammo#0",
+    "event": "Saga + Box of Greed",
+    "warlord": "Tavis Jape",
+    "display_name": "graham",
+    "timestamp": "2026-12-03T02:34:48.224Z",
+    "cardList": {
+      "Character": {
+        "count": 25,
+        "mainDeck": {
+          "Shadowreaver": 3,
+          "Demon of Kvar": 3,
+          "Blitzer": 1,
+          "Bikram Bullstrength": 3,
+          "Veteran Bowman": 3,
+          "Toren Yscar": 1,
+          "R'Veeka": 2,
+          "Master Dresden": 3
+        },
+        "startingArmy": {
+          "Tavis Jape": 1,
+          "Brine Fiend": 3,
+          "Shambling Horror": 2
+        }
+      },
+      "Item": {
+        "count": 4,
+        "mainDeck": {
+          "Hod's Legacy": 1,
+          "Ring of the Savant": 1,
+          "Hunting Staff": 2
+        },
+        "startingArmy": {}
+      },
+      "Action": {
+        "count": 21,
+        "mainDeck": {
+          "Epic Judgment": 3,
+          "Divine Respite": 2,
+          "Wither": 3,
+          "Spiritual Weapon": 3,
+          "Soothing Waters": 3,
+          "Minor Miracle": 1,
+          "Mass Blessing": 3,
+          "Kor's Patience": 3
+        },
+        "startingArmy": {}
+      }
+    }
   }
 ]
