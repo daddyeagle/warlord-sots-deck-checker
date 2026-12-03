@@ -1080,5 +1080,59 @@
         "startingArmy": {}
       }
     }
+  },
+  {
+    "username": "167426287139291136",
+    "discordId": "167426287139291136",
+    "discord_username": "bblade317#0",
+    "event": "Saga + Box of Greed",
+    "warlord": "Adathan, Celestial Messenger",
+    "display_name": "Bblade317",
+    "timestamp": "2026-12-03T00:00:28.549Z",
+    "cardList": {
+      "Character": {
+        "count": 24,
+        "mainDeck": {
+          "R'Veeka": 2,
+          "Shadan Alder": 3,
+          "Spencer Latham": 3,
+          "Peyton Latham": 2,
+          "Toren Yscar": 2,
+          "Blitzer": 2,
+          "Brightwing": 1,
+          "Field Marshal Malexin": 3
+        },
+        "startingArmy": {
+          "Keen Eared Sentry": 2,
+          "Crownland Strategist": 2,
+          "Aida": 1,
+          "Adathan, Celestial Messenger": 1
+        }
+      },
+      "Action": {
+        "count": 20,
+        "mainDeck": {
+          "Soothing Waters": 2,
+          "Treewalk": 2,
+          "Leveled!": 3,
+          "Minor Miracle": 3,
+          "Mass Blessing": 3,
+          "Fateshift": 2,
+          "Epic Judgment": 2,
+          "Divine Respite": 3
+        },
+        "startingArmy": {}
+      },
+      "Item": {
+        "count": 6,
+        "mainDeck": {
+          "Storm Shard": 1,
+          "Ring of the Savant": 2,
+          "Figurine of Protection": 2,
+          "Hod's Legacy": 1
+        },
+        "startingArmy": {}
+      }
+    }
   }
 ]
