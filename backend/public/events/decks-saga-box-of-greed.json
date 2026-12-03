@@ -1188,5 +1188,59 @@
         "startingArmy": {}
       }
     }
+  },
+  {
+    "username": "251637874351407105",
+    "discordId": "251637874351407105",
+    "discord_username": "sammers3169#0",
+    "event": "Saga + Box of Greed",
+    "warlord": "Warboss Azh'kal",
+    "display_name": "sam",
+    "timestamp": "2026-12-03T02:23:42.083Z",
+    "cardList": {
+      "Character": {
+        "count": 25,
+        "mainDeck": {
+          "'Mad' Pat Carrik": 1,
+          "Verusk": 3,
+          "Thunic Yeti": 2,
+          "Shadowreaver": 3,
+          "Sethusk": 3,
+          "Doo'run": 3,
+          "Blitzer": 1,
+          "Bikram Bullstrength": 3
+        },
+        "startingArmy": {
+          "Warboss Azh'kal": 1,
+          "'Mad' Pat Carrik": 1,
+          "Novice Pyro": 1,
+          "Bear Legion Recruit": 3
+        }
+      },
+      "Item": {
+        "count": 9,
+        "mainDeck": {
+          "Vanguard's Presence": 1,
+          "Steelforge Regalia": 1,
+          "Rockarm": 1,
+          "Hunting Staff": 1,
+          "Heavy Charger": 2,
+          "Deverenus' Axe": 3
+        },
+        "startingArmy": {}
+      },
+      "Action": {
+        "count": 16,
+        "mainDeck": {
+          "Prime Positioning": 3,
+          "Loyalty's Reward": 3,
+          "Lights of Revealing Sword": 3,
+          "Final Farewell": 2,
+          "Crush": 2,
+          "Arcane Approach": 3
+        },
+        "startingArmy": {}
+      }
+    }
   }
 ]
