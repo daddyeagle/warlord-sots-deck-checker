@@ -1343,5 +1343,59 @@
         "startingArmy": {}
       }
     }
+  },
+  {
+    "username": "892597520931364964",
+    "discordId": "892597520931364964",
+    "discord_username": ".atomic_tomato.#0",
+    "event": "Saga + Box of Greed",
+    "warlord": "Lekar Osud",
+    "display_name": "Atomic_Tomato",
+    "timestamp": "2026-12-03T03:22:16.941Z",
+    "cardList": {
+      "Character": {
+        "count": 25,
+        "mainDeck": {
+          "Verdigris": 1,
+          "Toren Yscar": 1,
+          "Swiftcloud": 2,
+          "Rotwing": 1,
+          "Oracle of Kavara": 3,
+          "Morrigan De Danaan": 1,
+          "Master Dresden": 2,
+          "Dreadfang": 1,
+          "Callow Rowan": 3,
+          "Blackwind": 3,
+          "Beradah Dythanus": 1
+        },
+        "startingArmy": {
+          "Lekar Osud": 1,
+          "Graveyard Librarian": 2,
+          "Corpse Crowd": 3
+        }
+      },
+      "Action": {
+        "count": 12,
+        "mainDeck": {
+          "Well Supplied": 3,
+          "Meet at the Inn!": 3,
+          "Grave Exchange": 3,
+          "Back Alley Tavern": 3
+        },
+        "startingArmy": {}
+      },
+      "Item": {
+        "count": 13,
+        "mainDeck": {
+          "Strongarm Stout": 3,
+          "Storm Shard": 1,
+          "Heerman's Epic": 1,
+          "Figurine of Wonder": 3,
+          "Cyldragen's Tome": 2,
+          "Bloodsteed": 3
+        },
+        "startingArmy": {}
+      }
+    }
   }
 ]
